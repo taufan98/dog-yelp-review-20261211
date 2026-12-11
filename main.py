@@ -13,6 +13,7 @@ ENTRY = '★★★★☆ He flinches at his own doorbell, looks at ME to announc
 
 
 def main() -> None:
+    # Gate: UTF-8 text of 1-199 characters, one line, not only whitespace.
     assert 1 <= len(ENTRY) <= 199
     assert ENTRY.strip()
     assert "\n" not in ENTRY and "\r" not in ENTRY
